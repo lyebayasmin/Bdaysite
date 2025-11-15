@@ -1,0 +1,192 @@
+body{
+    background-color: blueviolet;
+     overflow-x: hidden;
+}
+
+h2{
+    font-size: 13px;
+    margin-top: 5%;
+    color: #CCFFDD;
+    text-align: center;
+    font-family: 'Cute Font', cursive;
+   animation: myAnimation 4s ease 1s infinite normal;
+     text-shadow: 
+        0 0 10px #ff9ee6,
+        0 0 20px #ff9ee6,
+        0 0 30px #ff9ee6;
+
+}
+
+@keyframes myAnimation{
+    from{
+
+        font-size: 13px;
+    }
+    to{
+        font-size: 70px;
+
+    }
+}
+
+.box{
+    height: 50px;
+    width: 50px;
+    border-radius: 70px;
+    margin: 50px;
+    animation: ballon 2s ease 0s infinite;
+
+}
+.mainbox{
+    position: relative;
+    height: 100vh; 
+    width: 100vw; 
+}
+
+#box1{
+    background-color: blue;
+    position: absolute;
+    top: 20%;
+    right: 60%;
+}
+
+#box2{
+    background-color: yellow;
+    position: absolute;
+    position: absolute;
+    top: 5%;
+    right: 3%;
+}
+#box3{
+    background-color: palevioletred;
+    position: absolute;
+    top: 10%;
+    right: 40%;
+}
+
+#box4{
+    background-color: palegreen;
+    position: absolute;
+    top: 10%;
+    right: 13%;
+}
+#box5{
+    background-color: orange;
+    position: absolute;
+    top: 6%;
+    right: 80%;
+}
+
+#box6{
+    background-color: greenyellow;
+    position: absolute;
+    top: 18%;
+    left: 1%;
+}
+#box7{
+    background-color: rgb(209, 150, 99);
+    position: absolute;
+    top: 20%;
+    right: 25%;
+}
+#box8{
+    background-color: brown;
+    position: absolute;
+    top: 40%;
+    right: 10%;
+}
+#box9{
+    background-color: red;
+    position: absolute;
+    top: 64%;
+    right: 90%;
+}
+#box10{
+    background-color: plum;
+    position: absolute;
+    top: 75%;
+    right: 70%;
+}
+#box11{
+    background-color: teal;
+    position: absolute;
+    top: 70%;
+    right: 40%;
+}
+#box12{
+    background-color: powderblue;
+    position: absolute;
+    top: 50%;
+    right: 57%;
+}
+
+@keyframes ballon{
+    from{
+        height: 10px;
+        width: 10px;
+    }
+
+    to{
+        height: 60px;
+        width: 60px;
+    }
+}
+
+p{
+    width: 40%;
+    height: 400px;
+    margin-left: 10%;
+    font-family: 'Fredoka One', cursive;
+    color: plum;
+     
+
+}
+
+@media(max-width:400px){
+    p{
+        width: 80%;
+    }
+}
+
+.msg{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.msg img{
+    width: 400px;
+    height: 350px;
+}
+.img2{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: baseline;
+}
+.img2 img{
+    width: 10%;
+    height: 10%;
+    animation: picAnimation 4s ease 1s infinite normal;;
+
+}
+
+@keyframes picAnimation{
+    from{
+         width: 10%;
+    height: 10%;
+
+    }
+    to{
+          width: 20%;
+    height: 20%px;
+
+    }
+
+}
+
+#img3{
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+
